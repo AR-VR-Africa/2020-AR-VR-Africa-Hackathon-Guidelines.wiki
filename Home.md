@@ -5,7 +5,7 @@ Welcome to the AR-VR-Africa-Hackathon-Guidelines wiki!
 Congratulations! You have been shortlisted for participation in the AR/VR Africa Hackathon. We are thrilled to have you take part and look forward to content you will create. This document spells out the terms and conditions that will govern your participation in the hackathon.
 
 ## Terms and Conditions
-_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D on Friday, April 20th 2018._
+_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D on Friday, December 4th 2020._
 
 ## Entry conditions of the Hackathon
 1. Entry is undertaken by individuals only and no individual may enter the Hackathon in their capacity as a member or director of an incorporated or unincorporated business. All entrants must be aged 18 or over.
