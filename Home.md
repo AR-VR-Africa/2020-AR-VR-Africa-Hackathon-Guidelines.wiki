@@ -5,11 +5,11 @@ Welcome to the AR-VR-Africa-Hackathon-Guidelines wiki!
 Congratulations! You have been shortlisted for participation in the AR/VR Africa Hackathon. We are thrilled to have you take part and look forward to content you will create. This document spells out the terms and conditions that will govern your participation in the hackathon.
 
 ## Terms and Conditions
-_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D on Friday, December 4th 2020._
+_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D and her Country Partners (hereafter Imisi 3D) on Friday, December 4th 2020._
 
 ## Entry conditions of the Hackathon
 1. Entry is undertaken by individuals only and no individual may enter the Hackathon in their capacity as a member or director of an incorporated or unincorporated business. All entrants must be aged 18 or over.
-1. To take part in the AR/VR Africa Hackathon, you must register via the hackathon’s sign up form before March 20th 2018, or as advised by the organisers.
+1. To take part in the AR/VR Africa Hackathon, you must register via the hackathon’s sign up form from July 12th 2020, or as advised by the organisers.
 1. On the hackathon day, you are not permitted to bring in pre-created assets you may need for your hack. 
 1. By registering for and participating in the Hackathon, the entrants:
    1. warrant that they have complied with these Entry Conditions;
@@ -44,7 +44,7 @@ _By participating in one or more of the hackathons, entrants agree to be bound b
 2. All contestants are expected to open source a portion of their project - can be a component, a special sorting algorithm or even the entire project
 
 ## Submission of Entries and Judging of Entries
-1. Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the evening of the Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
+1. Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the final evening of the Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
 1. Selection of the winning entries for the Hackathon shall be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be entered into. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
 1. The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meets the following criteria:
    1. it is feasible;
@@ -53,10 +53,10 @@ _By participating in one or more of the hackathons, entrants agree to be bound b
    1. it makes effective use of AR or VR Technology; and
    1. it is innovative.
 1. If, in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
-1. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the hackathon and AR/VR Africa for a period of twelve (12) months following the end of the Hackathon, in which the winning entry is entered and at no cost to Imisi3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi3D.
+1. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the hackathon and AR/VR Africa for a period of twelve (12) months following the end of the Hackathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
 
 ## Award of Prizes
-1. Prize money shall be distributed to each of the winning entrants by cheque or as the sponsor deems fit.
+1. Prize money shall be distributed to each of the winning entrants by cheque or as the prize sponsor deems fit.
 2. Where requested by the organisers, each member of the winning teams undertakes to provide progress reports detailing all progress made with the winning entries. Such progress reports shall be completed detailing progress after 3 months, 6 months and 9 months of the last day of the Hackathon.
 
 ## Personal Data
