@@ -1,6 +1,6 @@
 Welcome to the AR-VR-Africa-Hackathon-Guidelines wiki!
 
-# AR/VR Africa Hackathon Participant Guidelines
+# 2020 AR/VR Africa Hackathon Participant Guidelines
 
 Congratulations! You have been shortlisted for participation in the AR/VR Africa Hackathon. We are thrilled to have you take part and look forward to content you will create. This document spells out the terms and conditions that will govern your participation in the hackathon.
 
