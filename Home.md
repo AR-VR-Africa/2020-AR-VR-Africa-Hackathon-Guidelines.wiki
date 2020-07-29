@@ -2,15 +2,15 @@ Welcome to the AR-VR-Africa-Hackathon-Guidelines wiki!
 
 # 2020 AR/VR Africa Hackathon Participant Guidelines
 
-Congratulations! You have been shortlisted for participation in the AR/VR Africa Hackathon. We are thrilled to have you take part and look forward to content you will create. This document spells out the terms and conditions that will govern your participation in the hackathon.
+Congratulations! You have registered for participation in the AR/VR Africa Hackathon. We are thrilled to have you take part and look forward to the content you will create. This document spells out the terms and conditions that will govern your participation in the hackathon.
 
 ## Terms and Conditions
-_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D and her Country Partners (hereafter Imisi 3D) on Friday, December 4th 2020._
+_By participating in one or more of the hackathons, entrants agree to be bound by, and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Hackathon being hosted by Imisi 3D and her Country Partners (hereafter Imisi 3D) from August to December 2020._
 
 ## Entry conditions of the Hackathon
 1. Entry is undertaken by individuals only and no individual may enter the Hackathon in their capacity as a member or director of an incorporated or unincorporated business. All entrants must be aged 18 or over.
-1. To take part in the AR/VR Africa Hackathon, you must register via the hackathon’s sign up form from July 12th 2020, or as advised by the organisers.
-1. On the hackathon day, you are not permitted to bring in pre-created assets you may need for your hack. 
+1. To take part in the AR/VR Africa Hackathon, you must register via the hackathon’s registration form from August 1st 2020, or as advised by the organisers.
+1. On the hackathon finale day, you are not permitted to bring in pre-created assets you may need for your hack. 
 1. By registering for and participating in the Hackathon, the entrants:
    1. warrant that they have complied with these Entry Conditions;
    1. consent to their name, image, likeness, photograph, video, hometown, description of their entry and biography being used by the Hackathon organisers on their websites, in promotional material, and in any publicity accompanying or resulting from the Hackathon including but not limited to any press articles, blogs or articles on social media pages;
@@ -19,7 +19,7 @@ _By participating in one or more of the hackathons, entrants agree to be bound b
 1. By participating in the Hackathon, you will be disclosing and demonstrating your entry to other entrants of the Hackathon and the Judging Panel. You must ensure that you are comfortable sharing any information and ideas in this way.
 1. Entrants are responsible for all costs associated with their attendance at the Hackathon including but not limited to transport and accommodation.
 1. The organisers reserve the right to disqualify any entrant(s) from the Hackathon without liability where they:-
-   1. Use any of the Hackathon to market any goods/services they provide themselves or through a legal entity they are associated with;
+   1. Use the Hackathon to market any goods/services they provide themselves or through a legal entity they are associated with;
    1. Act in such as way as to bring the Hackathon or its organisers into disrepute in the reasonable opinion of the Event Organiser.
    1. Act in such as way as to threaten or risk the health or wellbeing of themselves or others.
    1. Infringe or fail to comply with these Terms and Conditions.
@@ -37,23 +37,27 @@ _By participating in one or more of the hackathons, entrants agree to be bound b
    1. Advocate, promote or assist any unlawful act such as (by way of example only) infringement of Intellectual Property Rights or computer misuse.
 
 ## Registration of Teams and Entries
-1. Any changes to the membership of the team over the course of a Hackathon must be communicated to the Event Organiser immediately. If no changes are so communicated to the Event Organiser, each team will be regarded as consisting of the individuals notified on the first day of the Hackathon for the purposes of any prize money distribution to such team if it wins.
+1. Any changes to the membership of the team over the course of a Hackathon must be communicated to the Event Organiser immediately. If no changes are so communicated to the Event Organiser, each team will be regarded as consisting of the individuals notified on when registering for the Hackathon for the purposes of any prize money distribution to such team if it wins.
 
 ## Open source and Intellectual Property Rights
-1. All submissions to the AR/VR Africa Hackathon remain the intellectual property of the individuals or organizations that developed them. By registering, consenting to the terms of the Hackathon, and entering a Submission, however, the Participant agrees that the organizers and technology partners reserve an irrevocable, nonexclusive, royalty-free license to use, distribute to the public, and publicly display and perform a submission for a period of one year starting on the date of the announcement of contest winners as an example of work. We encourage participants to open source their projects to both share their hacks with the greater community and promote innovation in this space.
+1. All submissions to the AR/VR Africa Hackathon remain the intellectual property of the individuals or organizations that developed them except where challenge requirements stipulate otherwise. By registering, consenting to the terms of the Hackathon, and entering a Submission, however, the Participant agrees that the organizer reserves an irrevocable, nonexclusive, royalty-free license to use, distribute to the public, and publicly display and perform a submission for a period of one year starting on the date of the announcement of contest winners as an example of work. We encourage participants to open source their projects to both share their hacks with the greater community and promote innovation in this space.
 2. All contestants are expected to open source a portion of their project - can be a component, a special sorting algorithm or even the entire project
 
-## Submission of Entries and Judging of Entries
+## Submission of Entries and Judging of Entries for Online Challenges
+1. Each team of entrants will submit their entry in accordance with the Challenge requirements made known. Submissions will consist of GitHub repositories, 5 minute video demos, and an executable file in a format requested by the sponsoring organisation.
+2. Selection of the winning entries for the Sponsored Challenge shall be carried out by the Judging Panel. Winners will be announced at the end of the judging period. The judges/sponsoring organisation’s decision is final and no correspondence will be entered into. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to submissions.
+
+## Submission of Entries and Judging of Entries for the Finale
 1. Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the final evening of the Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
-1. Selection of the winning entries for the Hackathon shall be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be entered into. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
-1. The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meets the following criteria:
+2. Selection of the winning entries for the Hackathon shall be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be entered into. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
+3. The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meets the following criteria:
    1. it is feasible;
    1. it has potential to solve a need or issue aligned with the hackathon themes in the current society and world;
    1. it exhibits creativity;
    1. it makes effective use of AR or VR Technology; and
    1. it is innovative.
-1. If, in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
-1. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the hackathon and AR/VR Africa for a period of twelve (12) months following the end of the Hackathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
+4. If, in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
+5. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the hackathon and AR/VR Africa for a period of twelve (12) months following the end of the Hackathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
 
 ## Award of Prizes
 1. Prize money shall be distributed to each of the winning entrants by cheque or as the prize sponsor deems fit.
